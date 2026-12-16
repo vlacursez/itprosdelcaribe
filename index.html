@@ -168,6 +168,27 @@
       </section>
     </main>
 
+    <div class="chat-widget">
+      <button class="chat-launcher" id="chat-toggle" type="button" aria-label="Abrir chat de WhatsApp" aria-expanded="false" aria-controls="demo-chat-panel">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.25 11.55a8.18 8.18 0 0 1-8.25 8.1 8.55 8.55 0 0 1-3.85-.91L3.75 20l1.27-4a7.93 7.93 0 0 1-1.27-4.28 8.18 8.18 0 0 1 8.25-8.1 8.18 8.18 0 0 1 8.25 7.93Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11.8h.01M12 11.8h.01M16 11.8h.01" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg>
+      </button>
+      <section class="demo-chat-panel" id="demo-chat-panel" aria-label="Chat de demostración" hidden>
+        <header class="chat-head">
+          <span class="chat-head-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20.25 11.55a8.18 8.18 0 0 1-8.25 8.1 8.55 8.55 0 0 1-3.85-.91L3.75 20l1.27-4a7.93 7.93 0 0 1-1.27-4.28 8.18 8.18 0 0 1 8.25-8.1 8.18 8.18 0 0 1 8.25 7.93Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="chat-head-copy"><strong>Chat de WhatsApp</strong><small>Demostración informativa</small></span>
+          <button class="chat-close" id="chat-close" type="button" aria-label="Cerrar chat">×</button>
+        </header>
+        <div class="chat-messages" id="chat-messages" aria-live="polite" aria-relevant="additions text">
+          <div class="chat-row assistant"><span class="chat-sender">ITPROS DEL CARIBE</span><div class="chat-bubble">Hola. Soy el chat demostrativo de ITPROS DEL CARIBE. Puedo orientarte sobre servicios, certificaciones, misión, visión, valores, ubicación y contacto que aparecen en esta página. No tengo información de proyectos específicos.</div></div>
+        </div>
+        <form class="chat-compose" id="chat-form">
+          <label class="sr-only" for="chat-input">Escribe tu consulta</label>
+          <input class="chat-input" id="chat-input" name="message" type="text" maxlength="500" autocomplete="off" placeholder="Escribe tu consulta..." />
+          <button class="chat-send" type="submit" aria-label="Enviar mensaje"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m21 3-7.4 18-3.8-7.8L2 9.4 21 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.8 13.2 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </form>
+        <div class="chat-disclaimer">Respuestas automáticas basadas únicamente en el contenido de esta página.</div>
+      </section>
+    </div>
     <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="#inicio"><img src="assets/logo-itpros-caribe.png" alt="ITPros del Caribe" /></a><p>Soporte y consultoría de TI<br />Barranquilla · Región Caribe, Colombia</p><a class="back-top" href="#inicio">Volver arriba ↑</a><details class="photo-credits"><summary>Créditos de fotografía</summary><div class="photo-credit-list"><span>Infraestructura: <a href="https://www.pexels.com/photo/network-servers-on-an-enclosure-6466141/" target="_blank" rel="noopener noreferrer">Sergei Starostin / Pexels</a></span><span>Conectividad: <a href="https://www.pexels.com/photo/ethernet-cables-plugged-on-a-server-rack-1054397/" target="_blank" rel="noopener noreferrer">Josh Sorenson / Pexels</a></span><span>Consultoría: <a href="https://www.pexels.com/photo/a-person-using-a-laptop-while-in-a-meeting-7693733/" target="_blank" rel="noopener noreferrer">Yan Krukau / Pexels</a></span><span>Soporte: <a href="https://www.pexels.com/photo/photo-of-a-man-and-a-woman-putting-on-their-headsets-7709215/" target="_blank" rel="noopener noreferrer">MART PRODUCTION / Pexels</a></span><span>Mantenimiento: <a href="https://www.pexels.com/photo/a-man-fixing-a-laptop-7639370/" target="_blank" rel="noopener noreferrer">IT services EU / Pexels</a></span><span>Monitoreo técnico: <a href="https://www.pexels.com/photo/software-engineer-standing-beside-server-racks-1181354/" target="_blank" rel="noopener noreferrer">Christina Morillo / Pexels</a></span><a href="https://www.pexels.com/license/" target="_blank" rel="noopener noreferrer">Licencia Pexels</a></div></details><small class="copyright">© 2026 ITPROS DEL CARIBE. Todos los derechos reservados. Página generada y desarrollada por ITPROS DEL CARIBE.</small></div></footer>
     <script src="script.js"></script>
   </body>
