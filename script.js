@@ -92,6 +92,27 @@ restartReelTimer();
     messages.scrollTop=messages.scrollHeight;
   }
 
+  const waitMs=10000;
+  toggle.disabled=true;
+  toggle.setAttribute('aria-disabled','true');
+  toggle.setAttribute('aria-label','Chat disponible en 10 segundos');
+  toggle.title='Disponible después de 10 segundos en la página';
+  let visibleTime=0;
+  let visibilityMark=performance.now();
+  const waitTimer=window.setInterval(()=>{
+    const now=performance.now();
+    if(!document.hidden)visibleTime+=now-visibilityMark;
+    visibilityMark=now;
+    if(visibleTime>=waitMs){
+      toggle.disabled=false;
+      toggle.setAttribute('aria-disabled','false');
+      toggle.setAttribute('aria-label','Abrir chat de WhatsApp');
+      toggle.title='';
+      window.clearInterval(waitTimer);
+    }
+  },250);
+  document.addEventListener('visibilitychange',()=>{visibilityMark=performance.now();});
+
   const unknown={
     text:'No tengo esa información. Voy a trasladar la conversación con un asesor. Para continuar, puedes escribirnos directamente:',
     actions:[{href:wa,label:'Continuar por WhatsApp'},{href:email,label:'Enviar correo'}]
