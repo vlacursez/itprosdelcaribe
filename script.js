@@ -64,7 +64,7 @@ restartReelTimer();
 
   const wa='https://wa.me/573150516532?text=Hola%2C%20deseo%20continuar%20mi%20consulta%20con%20un%20asesor%20de%20ITPROS%20DEL%20CARIBE';
   const email='mailto:vlacursez@gmail.com';
-  const clean=value=>value.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();
+  const clean=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 
   function addMessage(text,who='assistant',actions=[]){
     const row=document.createElement('div');
@@ -98,13 +98,13 @@ restartReelTimer();
   };
   function answer(raw){
     const q=clean(raw);
-    if(/\\b(hola|buenas|buenos dias|buenas tardes|buenas noches|gracias)\\b/.test(q))
+    if(/\b(hola|buenas|buenos dias|buenas tardes|buenas noches|gracias)\b/.test(q))
       return {text:'Hola. Puedo orientarte con la información publicada sobre servicios, certificaciones, misión, visión, valores, ubicación y contacto.'};
 
     if(/proyect|caso de exito|casos de exito|clientes|referencias/.test(q))
       return unknown;
 
-    if(/certificacion|certiprof|aiam|i42001ia|iso ?\\/?iec ?42001|auditor interno/.test(q))
+    if(/certificacion|certiprof|aiam|i42001ia|iso ?\/?iec ?42001|auditor interno/.test(q))
       return {text:'La página presenta dos certificaciones de CertiProf:\n• Auditor interno ISO/IEC 42001:2023: orientada a evaluar evidencias y controles de un Sistema de Gestión de IA, registrar hallazgos y apoyar el seguimiento de acciones correctivas y la mejora continua.\n• AI Agent Manager: enfocada en planificar y supervisar agentes de IA, definir propósito, alcance y permisos, establecer gobernanza y supervisión humana, y medir resultados.'};
 
     if(/mision|misio|proposito/.test(q))
